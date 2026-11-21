@@ -1,0 +1,15 @@
+= Changelog
+
+== 2026-11-20
+
+=== Docs template pointer
+
+* Record the suggested default docs template from dev-centr/agent-rules. The choice is a URL in this repo, not a pasted copy of the template.
+
+== 2026-11-12
+
+=== agent-rules wrapper create missing files / sections (existin
+
+* agent-rules wrapper: create missing files / sections (existing content kept).
+* docs: point org work at the private market plan
+
